@@ -5,7 +5,7 @@ There are no prebuilt binaries. You have to compile the program yourself. There 
 - or [Nix](https://nixos.org/download)
 
 ## Installation using Rust and Redis
-[Rust](https://www.rust-lang.org/tools/install) >= 1.60 and [Redis](https://redis.io/docs/getting-started/installation/)
+1. First you need to install [Rust](https://www.rust-lang.org/tools/install) 1.60 or newer and [Redis](https://redis.io/docs/getting-started/installation/)
 
 ## Installation using Docker
 
