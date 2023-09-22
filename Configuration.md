@@ -6,7 +6,7 @@ To apply changes in `/configuration/*.toml` files you have to restart the progra
 host = "127.0.0.1"
 port = 8080
 
-# good to know: all POST data are sent usin stream (using multipart form)
+# good to know: all POST data are sent using stream (multipart form)
 body_limit_in_bytes = 30_000_000_000
 
 [storage]
