@@ -5,7 +5,15 @@ There are no prebuilt binaries. You have to compile the program yourself. There 
 - or [Nix](https://nixos.org/download)
 
 ## Installation using Rust and Redis
-1. First you need to install [Rust](https://www.rust-lang.org/tools/install) 1.60 or newer and [Redis](https://redis.io/docs/getting-started/installation/)
+This guide assumes you're using Unix based OS.
+
+1. Install [Rust](https://www.rust-lang.org/tools/install) and [Redis](https://redis.io/docs/getting-started/installation/)
+2. Clone the repository using `git clone https://github.com/quick-898/copycat.git` command
+3. Enter copycat directory using `cd copycat` command
+4. Compile the program using `cargo build --release` command
+
+After that, you can find executable `copycat` in `/copycat/target/release`.
+`./copycat`
 
 ## Installation using Docker
 
