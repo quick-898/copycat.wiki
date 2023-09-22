@@ -1,4 +1,4 @@
-To apply changes in `/configuration/*.toml` files you have to restart the program
+To apply changes in `/configuration/*.toml` files you have to restart the program.
 
 # config.toml
 ```toml
@@ -46,5 +46,19 @@ ports = 2_000
 uri = "redis://127.0.0.1:6379/"
 ```
 
-
 # ports.toml
+To detect port for plugin/mod, the text needs to contain text of message where port appears.
+```toml
+[ports.plugins]
+votifier = ["Votifier enabled on socket"]
+geyser = ["Geyser started on"]
+dynmap = ["Web server started on address"]
+simplevoicechat = ["[voicechat] Server started at port"]
+plan = ["Webserver running on PORT"]
+
+[ports.mods]
+simplevoicechat = [
+    "[voicechat/] Server started at port",
+    "[voicechat] Server started at port"
+]
+```
