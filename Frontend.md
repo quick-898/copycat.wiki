@@ -1,1 +1,1 @@
-.
+# Svelte support
