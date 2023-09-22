@@ -1,3 +1,3 @@
 ## Requirements
-- Rust >= 1.60 or Docker
-- Redis
+- Rust >= 1.60 and Redis installed
+- or Docker
