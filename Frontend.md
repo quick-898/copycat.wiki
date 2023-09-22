@@ -1,1 +1,1 @@
-# Svelte support
+# Svelte(Kit) support
