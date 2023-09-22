@@ -5,7 +5,7 @@ There are no prebuilt binaries. You have to compile the program yourself. There 
 - or [Nix](https://nixos.org/download)
 
 ## Installation using Rust and Redis
-This guide assumes you're using Unix based OS.
+This guide assumes you're using Unix based OS (Linux/MacOS).
 
 1. Install [Rust](https://www.rust-lang.org/tools/install) and [Redis](https://redis.io/docs/getting-started/installation/)
 2. Clone the repository using `git clone https://github.com/quick-898/copycat.git` command
