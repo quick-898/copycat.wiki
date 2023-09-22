@@ -16,7 +16,7 @@ After that you can find `copycat` file in `/copycat/target/release`.
 
 Make the file executable using `chmod +x copycat` command and move it to project root directory (`/copycat/` folder - same directory where `/src/`, `/frontend/` and `/configuration/` directories are).
 
-Now you can run the program using `./copycat` command. All files (and directories) except `/configuration/`, `/data/`, `/frontend/`, `/scripts/` can be deleted.
+Now you can run the program using `./copycat` command. All files (and directories) except `/configuration/`, `/data/`, `/frontend/`, `/scripts/` and `copycat` can be deleted.
 
 ## Installation using Docker
 
