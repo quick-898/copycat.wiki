@@ -47,7 +47,7 @@ uri = "redis://127.0.0.1:6379/"
 ```
 
 # ports.toml
-To detect port for plugin/mod, the text needs to contain text of message where port appears.
+To detect port for plugin/mod, the text in configuration needs to contain part of message where port appears.
 ```toml
 [ports.plugins]
 votifier = ["Votifier enabled on socket"]
