@@ -36,6 +36,10 @@ allow_origin = "*"
 # maximum size of paste. Will be shortened if limit exceeded
 size_limit_in_bytes = 5_000_000
 
+[analyzer]
+# delimiter for messages without log level that doesn't appear in console/logs by default, usually messages from panel/host
+custom_highlighting = ["Multicraft]", "PebbleHost]", "PebbleHost Loader]"]
+
 # number of first n lines analyzer will scan
 [analyzer.lines_limits]
 server = 2_000
