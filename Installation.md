@@ -12,8 +12,7 @@ This guide assumes you're using Unix based OS.
 3. Enter copycat directory using `cd copycat` command
 4. Compile the program using `cargo build --release` command
 
-After that, you can find executable `copycat` in `/copycat/target/release`.
-`./copycat`
+After that you can find `copycat` file in `/copycat/target/release`. Make the file executable using `chmod +x copycat` command and move it to root directory (= `/copycat/` folder - directory where `/src/`, `/frontend/` and `/configuration/` directories are).
 
 ## Installation using Docker
 
