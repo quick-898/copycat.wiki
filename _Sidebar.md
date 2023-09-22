@@ -1,1 +1,1 @@
-[Getting started](https://github.com/quick-898/copycat/wiki/)
+**[Getting started](https://github.com/quick-898/copycat/wiki/)**
