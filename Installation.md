@@ -1,6 +1,6 @@
 There are no prebuilt binaries. You have to compile the program yourself. There are 3 basic ways how to do it. Using:
 
-- Rust and Redis installed on the host system
+- Rust and Redis installed o host system
 - or [Docker](https://docs.docker.com/engine/install/)
 - or [Nix](https://nixos.org/download)
 
