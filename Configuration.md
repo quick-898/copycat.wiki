@@ -12,27 +12,28 @@ body_limit_in_bytes = 30_000_000_000
 [storage]
 # currently only available storage method is 'file'
 method = "file"
-# directory where pastes will be saved (relative to program directory)
+# directory where pastes will be stored. Relative to program directory
 directory = "./data"
 id_length = 7
 # number of hours after paste will be deleted. Set to 0 to avoid deleting
 expiration_in_hours = 0
 
 [frontend]
-# https://github.com/quick-898/copycat/wiki/Frontend (relative to program directory)
+# https://github.com/quick-898/copycat/wiki/Frontend; Relative to program directory
 directory = "./frontend"
 
 [frontend.svelte]
 # https://github.com/quick-898/copycat/wiki/Frontend#sveltekit-support
 enable_support = true
+# cannot start with underscore
 app_dir = "app"
 
-[cors]
 # allowed methods are GET and POST by default
+[cors]
 allow_origin = "*"
 
 [paste]
-# maximum size of paste. If limit is exceeded, data will be shortened
+# maximum size of paste. Will be shortened if limit exceeded
 size_limit_in_bytes = 5_000_000
 
 # number of first n lines analyzer will scan
