@@ -18,12 +18,13 @@ id_length = 7
 # number of hours after paste will be deleted. Set to 0 to avoid deleting
 expiration_in_hours = 0
 
+# https://github.com/quick-898/copycat/wiki/Frontend
 [frontend]
-# https://github.com/quick-898/copycat/wiki/Frontend; Relative to program directory
+# Relative to program directory
 directory = "./frontend"
 
-[frontend.svelte]
 # https://github.com/quick-898/copycat/wiki/Frontend#sveltekit-support
+[frontend.svelte]
 enable_support = true
 # cannot start with underscore
 app_dir = "app"
@@ -36,6 +37,7 @@ allow_origin = "*"
 # maximum size of paste. Will be shortened if limit exceeded
 size_limit_in_bytes = 5_000_000
 
+# https://github.com/quick-898/copycat/wiki/Analyzer
 [analyzer]
 # delimiter for messages with no log level that doesn't appear in
 # console/logs by default, usually messages from panel/host
@@ -46,6 +48,11 @@ custom_highlighting_delimiters = ["Multicraft]", "PebbleHost]", "PebbleHost Load
 server = 2_000
 plugins = 2_000
 ports = 2_000
+
+# https://github.com/quick-898/copycat/wiki/API
+[api]
+# is API accessible without API key?
+public = false
 
 [redis]
 uri = "redis://127.0.0.1:6379/"
