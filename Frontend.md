@@ -66,4 +66,4 @@ For building SvelteKit app, use [adapter-static](https://kit.svelte.dev/docs/ada
 
 # Good to know
 - If you want to write frontend in Tailwind without worrying about framework/build tool specific things, [Tailwind Standalone CLI](https://tailwindcss.com/blog/standalone-cli) might be useful
-- To apply changes in frontend files, just edit the file(s), no restart is needed
+- To apply changes in frontend files, just edit and save the files, no restart is needed
