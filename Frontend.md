@@ -43,6 +43,11 @@ struct <Type>Template {
 
 ```
 
+# Assets dir
+You can create `/assets/` directory in `/frontend/`. These files will be available on '/assets` route.
+
+This means that if you upload favicon.ico to /assets/, code in templates will look like this: `<link href="/assets/favicon.ico" ...>`
+
 # Is it possible to write frontend in JavaScript framework?
 Yes if you know what are you doing and follow few rules:
 
