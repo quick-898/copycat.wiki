@@ -70,7 +70,7 @@ struct Plugin {
 ## /api/ports/:id - GET
 ```rs
 
-struct Ports {
+struct Response {
     vanilla: VanillaPorts,
     plugins: HashMap<String, u16>,
     mods: HashMap<String, u16>,
