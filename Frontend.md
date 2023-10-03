@@ -45,8 +45,11 @@ struct <Type>Template {
 
 # Is it possible to write frontend in JavaScript framework?
 Yes if you know what are you doing and follow few rules. These are:
+
 HTML must be prerendered, not injected through JavaScript (so there's `##content##`).
+
 Don't forget to rename `index.html` to `index.htmpl`
+
 To host static JS/CSS files, you can use SvelteKit support.
 
 ## SvelteKit support
@@ -54,6 +57,6 @@ SvelteKit support option in config just allows you to statically host SvelteKit 
 
 **appDir name can't start with underscore.** You can change this in [svelte.config.js](https://kit.svelte.dev/docs/configuration#appdir)
 
-# Other
+# Good to know
 - If you want to write frontend in Tailwind without worrying about framework/build tool specific things, [Tailwind Standalone CLI](https://tailwindcss.com/blog/standalone-cli) might be useful
 - To apply changes in frontend, just edit the file(s), no restart is needed
