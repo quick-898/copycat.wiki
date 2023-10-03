@@ -99,6 +99,7 @@ returns if server platform is proxy
 returns if server version is modded
 
 ### server.is_known_version() -> bool
+
 returns if server version is known
 
 ### server.is_bukkit_based() -> bool
@@ -108,6 +109,7 @@ returns if server platform is Bukkit based
 return server version. "Unknown" if not detect. Can be used with custom operator `matchserver`
 
 ### server.platform() -> String
+
 returns server version. Available options are: Vanilla, Bukkit, Spigot, Paper, Pufferfish, Purpur, Fabric, Forge, BungeeCord, Waterfall and Velocity
 
 ## ports
