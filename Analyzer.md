@@ -125,7 +125,7 @@ returns query port
 returns RCON port
 
 # Custom operators
-Operators can be used with functions returning Option<T>. Following examples should be self-explaining.
+Following examples should be self-explaining. Version requirements must be valid semver (maximum 2 dots).
 ## matchver
 checks if version matches expression
 ```rs
