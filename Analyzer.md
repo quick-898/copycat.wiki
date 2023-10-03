@@ -92,14 +92,13 @@ returns plugins.
 ⚠️ function returns Option so it must be used only with custom operator `matchver` (more about custom operators below) ⚠️
 
 ## server
-## server.is_proxy() -> bool
+### server.is_proxy() -> bool
 returns if server platform is proxy
 
 ### server.is_modded() -> bool
 returns if server version is modded
 
 ### server.is_known_version() -> bool
-
 returns if server version is known
 
 ### server.is_bukkit_based() -> bool
@@ -109,8 +108,7 @@ returns if server platform is Bukkit based
 return server version. "Unknown" if not detect. Can be used with custom operator `matchserver`
 
 ### server.platform() -> String
-
-returns server version. Available options are: Vanilla, Bukkit, Spigot, Paper, Pufferfish, Purpur, Fabric, Forge, BungeeCord, Waterfall and Velocity
+returns server platform. Possible return values are: Vanilla, Bukkit, Spigot, Paper, Pufferfish, Purpur, Fabric, Forge, BungeeCord, Waterfall and Velocity
 
 ## ports
 All functions return 0 if not found. If you want to use String methods like ends_with(), first you need to convert port to string using `to_string()` fn.
