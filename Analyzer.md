@@ -112,8 +112,8 @@ returns server version
 ### server.platform() -> String
 returns server platform
 
-Possible values are:
-Vanilla, Bukkit, Spigot, Paper, Pufferfish, Purpur, Fabric, Forge, BungeeCord, WaterFall, Velocity
+Possible (case sensitive) return values are:
+vanilla, bukkit, spigot, paper, pufferfish, purpur, fabric, forge, bungeeCord, waterfall, velocity
 
 ## ports
 All functions return 0 if not found. If you want to use String methods like ends_with(), first you need to convert port to string using `to_string()` fn.
