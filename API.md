@@ -1,0 +1,96 @@
+# Authentication
+Standard API endpoints are accessible for everyone if `api.public` option in config is set to true.
+
+You can set API KEY by setting environment variable `API_KEY`. To authenticate request, send API KEY in `X-API-KEY` header.
+
+Response content type is `application/json`.
+
+# Standard endpoints
+## /api/all/:id - GET
+```rs
+struct Response {
+    plugins: HashMap<String, String>,
+    platform: Platform,
+    version: Option<String>,
+    is_modded: bool,
+    is_proxy: bool,
+    is_bukkit_based: bool,
+    ports: Ports,
+}
+
+enum Platform {
+    Vanilla,
+    CraftBukkit,
+    Spigot,
+    Paper,
+    Pufferfish,
+    Purpur,
+    Fabric,
+    Forge,
+    BungeeCord,
+    Waterfall,
+    Velocity,
+}
+
+struct Ports {
+    vanilla: VanillaPorts,
+    plugins: HashMap<String, u16>,
+    mods: HashMap<String, u16>,
+}
+
+struct VanillaPorts {
+    server: Option<u16>,
+    query: Option<u16>,
+    rcon: Option<u16>,
+}
+```
+
+## /api/about/:id - GET
+```rs
+struct Response {
+    platform: Platform,
+    version: Option<String>,
+    is_bukkit_based: bool,
+    is_modded: bool,
+    is_proxy: bool,
+}
+```
+
+## /api/plugins/:id - GET
+JSON items are automatically sorted by plugin name
+```rs
+type Response = Vec<Plugin>;
+
+struct Plugin {
+    name: String,
+    version: String,
+}
+```
+
+## /api/ports/:id - GET
+```rs
+
+struct Ports {
+    vanilla: VanillaPorts,
+    plugins: HashMap<String, u16>,
+    mods: HashMap<String, u16>,
+}
+
+struct VanillaPorts {
+    server: Option<u16>,
+    query: Option<u16>,
+    rcon: Option<u16>,
+}
+```
+
+
+# Admin endpoints
+Admin endpoints requires authentication even if disabled in config. If API key is not set on server, response will return error.
+## /api/admin/regenerate_content_types - POST
+Regenerates content types for all pastes
+```rs
+struct Response {
+    success: bool,
+    error: Option<String>,
+}
+```
