@@ -44,19 +44,20 @@ struct <Type>Template {
 ```
 
 # Is it possible to write frontend in JavaScript framework?
-Yes if you know what are you doing and follow few rules. These are:
+Yes if you know what are you doing and follow few rules:
 
-HTML must be prerendered, not injected through JavaScript (so there's `##content##`).
-
-Don't forget to rename `index.html` to `index.htmpl`
-
-To host static JS/CSS files, you can use SvelteKit support.
+- HTML must be prerendered, not injected through JavaScript (so there's `##content##`)
+- Don't forget to rename `index.html` to `index.htmpl`
+- To host static JS/CSS files, you can use SvelteKit support.
+Template syntax like {{ id -}} might be invalid for your framework build tool. In that case you have to use some placeholder like ###id### and replace it in the build. Also you may need to make changes in paths to static files if you're using other framework than SvelteKit.
 
 ## SvelteKit support
 SvelteKit support option in config just allows you to statically host SvelteKit appDir in `/frontend/` directory.
 
-**appDir name can't start with underscore.** You can change this in [svelte.config.js](https://kit.svelte.dev/docs/configuration#appdir)
+**appDir name can't start with underscore.** You can change this in [svelte.config.js](https://kit.svelte.dev/docs/configuration#appdir).
+
+For building SvelteKit app, use [adapter-static](https://kit.svelte.dev/docs/adapter-static).
 
 # Good to know
 - If you want to write frontend in Tailwind without worrying about framework/build tool specific things, [Tailwind Standalone CLI](https://tailwindcss.com/blog/standalone-cli) might be useful
-- To apply changes in frontend, just edit the file(s), no restart is needed
+- To apply changes in frontend files, just edit the file(s), no restart is needed
