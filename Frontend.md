@@ -49,6 +49,7 @@ Yes if you know what are you doing and follow few rules:
 - HTML must be prerendered, not injected through JavaScript (so there's `##content##`)
 - Don't forget to rename `index.html` to `index.htmpl`
 - To host static JS/CSS files, you can use SvelteKit support.
+
 Template syntax like {{ id -}} might be invalid for your framework build tool. In that case you have to use some placeholder like ###id### and replace it in the build. Also you may need to make changes in paths to static files if you're using other framework than SvelteKit.
 
 ## SvelteKit support
