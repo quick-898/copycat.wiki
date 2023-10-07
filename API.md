@@ -83,14 +83,39 @@ struct VanillaPorts {
 }
 ```
 
+## /api/leaks/:id - GET
+returns suspicious lines that may convict user from using leaked software
+```rs
+type Response = Vec<String>;
+```
 
 # Admin endpoints
 Admin endpoints requires authentication even if disabled in config. If API key is not set on server, response will return error.
+
+## /api/admin/scripts/:platform - GET
+```rs
+type Response = Vec<Entry>;
+
+struct Entry {
+    file_name: String,
+    content: String,
+    path: PathBuf,
+}
+```
+
 ## /api/admin/regenerate_content_types - POST
 Regenerates content types for all pastes
 ```rs
 struct Response {
     success: bool,
-    error: Option<String>,
+    message: Option<String>,
+}
+```
+
+## /api/admin/scripts/create/:platform/:file_name - POST
+```rs
+struct Response {
+  success: bool,
+  message: Option<String>,
 }
 ```
