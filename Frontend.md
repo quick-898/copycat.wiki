@@ -15,7 +15,7 @@ To highlight log levels, apply color to following classes
 # Template engine
 Thanks to [Tera template engine](https://keats.github.io/tera/), you can show server data to the user.
 
-If you're unsure about how this works, check out [/frontend/](https://github.com/abc/copycat/tree/main/frontend/).
+If you're unsure about how this works, check out [/frontend/](https://github.com/quick-898/copycat/tree/main/frontend/).
 
 ## Template signatures
 ### log.htmpl
