@@ -4,7 +4,7 @@ There are 5 required files in the `/frontend/` directory - `index.htmpl`, `log.h
 
 Every file except `index.htmpl` must contain the text `##content##`, which will be replaced with paste content.
 
-## Log highlighting
+# Log highlighting
 To highlight log levels, apply color to following classes
 - **i** for info
 - **w** for warn
