@@ -77,4 +77,4 @@ For building a SvelteKit app, use [adapter-static](https://kit.svelte.dev/docs/a
 # Good to know
 - If you want to write frontend in Tailwind without worrying about framework/build tool specific things, [Tailwind Standalone CLI](https://tailwindcss.com/blog/standalone-cli) might be useful
 - To apply changes in the frontend files, just edit and save the files, no restart is needed
-- Your framework may automatically delete CSS for unused selectors (log highlighting classes)
+- Your build tool may automatically delete CSS for unused selectors (log highlighting classes)
