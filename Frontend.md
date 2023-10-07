@@ -4,11 +4,6 @@ There are 5 required files in the `/frontend/` directory - `index.htmpl`, `log.h
 
 Every file except `index.htmpl` must contain the text `##content##`, which will be replaced with paste content.
 
-# Template engine
-Thanks to [Tera template engine](https://keats.github.io/tera/), you can show server data to the user.
-
-If you're unsure about how this works, check out [/frontend/](https://github.com/abc/copycat/tree/main/frontend/).
-
 ## Log highlighting
 To highlight log levels, apply color to following classes
 - **i** for info
@@ -16,6 +11,11 @@ To highlight log levels, apply color to following classes
 - **e** for error
 - **c** for custom
 - **u** for unknown
+
+# Template engine
+Thanks to [Tera template engine](https://keats.github.io/tera/), you can show server data to the user.
+
+If you're unsure about how this works, check out [/frontend/](https://github.com/abc/copycat/tree/main/frontend/).
 
 ## Template signatures
 ### log.htmpl
