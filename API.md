@@ -1,7 +1,7 @@
 # Authentication
 Standard API endpoints are accessible for everyone if `api.public` option in config is set to true.
 
-You can set API KEY by setting environment variable `API_KEY`. To authenticate request, send API KEY in `X-API-KEY` header.
+You can set API KEY by setting environment variable `API_KEY`. To authenticate request, send API key in `X-API-KEY` header.
 
 Response content type is `application/json`. :warning: Field names are converted into camelCase ⚠️ 
 
