@@ -90,7 +90,7 @@ type Response = Vec<String>;
 ```
 
 # Admin endpoints
-Admin endpoints requires authentication even if disabled in config. If API key is not set on server, response will return error.
+Admin endpoints requires authentication even if disabled in config. If API key is not set on server, response will return an error.
 
 ## /api/admin/scripts/:platform - GET
 ```rs
