@@ -4,6 +4,8 @@ There are 5 required files in the `/frontend/` directory - `index.htmpl`, `log.h
 
 Every file except `index.htmpl` must contain the text `##content##`, which will be replaced with paste content.
 
+Upload forms points to `/upload` and `/upload_file`. These forms must use enctype `multipart/form-data`. Required input (file/textarea) name  attribute is `content`.
+
 # Log highlighting
 To highlight log levels, apply color to following classes
 - **i** for info
