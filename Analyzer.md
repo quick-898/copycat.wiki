@@ -113,7 +113,7 @@ returns server version
 returns server platform
 
 Possible (case sensitive) return values are:
-vanilla, bukkit, spigot, paper, pufferfish, purpur, fabric, forge, bungeeCord, waterfall, velocity
+vanilla, bukkit, spigot, paper, pufferfish, purpur, fabric, forge, bungeecord, waterfall, velocity
 
 ## ports
 All functions return 0 if not found. If you want to use String methods like ends_with(), first you need to convert port to string using `to_string()` fn.
