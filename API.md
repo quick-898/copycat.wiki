@@ -3,7 +3,7 @@ Standard API endpoints are accessible for everyone if `api.public` option in con
 
 You can set API KEY by setting environment variable `API_KEY`. To authenticate request, send API KEY in `X-API-KEY` header.
 
-Response content type is `application/json`.
+Response content type is `application/json`. **Field names are in camelCase**.
 
 # Standard endpoints
 ## /api/all/:id - GET
@@ -100,6 +100,7 @@ struct Entry {
     file_name: String,
     content: String,
     path: PathBuf,
+    absolute_path: PathBuf,
 }
 ```
 
