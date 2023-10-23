@@ -1,8 +1,8 @@
-There are 5 required files in the `/frontend/` directory - `index.htmpl`, `log.htmpl`, `yaml.htmpl`, `json.htmpl` and `other.htmpl`. All of these are template files.
+There are 6 required files in the `/frontend/` directory - `index.htmpl`, `log.htmpl`, `yaml.htmpl`, `json.htmpl`, `detail.htmpl` and `other.htmpl`. All of these are template files.
 
 `index.htmpl` has content shown on an index page. Other files have content shown on paste according to their type.
 
-Every file except `index.htmpl` must contain the text `##content##`, which will be replaced with paste content.
+Every file except `index.htmpl` must contain the text `##content##`, which will be replaced with paste content or detail markdown in `detail.htmpl`.
 
 Upload forms points to `/upload` and `/upload_file`. These forms must use enctype `multipart/form-data`. Required input (file/textarea) name  attribute is `content`.
 
@@ -46,7 +46,7 @@ struct LogInfo {
     pub is_bukkit_based: bool,
 }
 ```
-### yaml.htmpl, json.htmpl and other.htmpl
+### yaml.htmpl, json.htmpl, detail.htmpl and other.htmpl
 ```rs
 // This means you can use {{ id }} in a template, which will be replaced with paste id instead
 struct NoLogTemplate {
