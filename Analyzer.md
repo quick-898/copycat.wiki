@@ -48,7 +48,7 @@ The Solution part is valid TOML. Every solution must have a header (which can be
 header = "header" # string
 solutions = ["some solution 1", "some solution 2"] # list of strings, cannot be a string
 private = false # bool - if true, detection will not be showed to users but can be accessed through API
-detail = "detail ID" # string
+detail = "detail ID" # string - ID of detail file available on /detail/ID route. File in /details/ directory must end with .md but omit the extension here
 level = "warn" # enum - critical/error/warn/info - used for sorting in templates. Critical detections will be at the top. Info by default
 ```
 
