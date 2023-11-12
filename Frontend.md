@@ -60,21 +60,7 @@ You can create an `/assets/` directory in `/frontend/`. These files will be avai
 
 This means that if you upload favicon.ico to /assets/, the code in the templates will look like this: `<link href="/assets/favicon.ico" ...>`
 
-# Is it possible to write frontend in a JavaScript framework?
-Yes, if you know what you are doing and follow a few rules:
-
-- HTML must be prerendered, not injected through JavaScript (so `##content##` can be replaced)
-- Don't forget to rename `index.html` to `index.htmpl`
-- To host static JS/CSS files, you can use the SvelteKit support.
-
 Template syntax like {{ id -}} might be invalid for your framework build tool. In that case you have to use some placeholder like ###id### and replace it in the build. Also you may need to make changes in some paths to static files if you're using framework other than SvelteKit.
-
-## SvelteKit support
-SvelteKit support option in config just allows you to statically host SvelteKit appDir in the `/frontend/` directory.
-
-**the appDir name can't start with an underscore.** You can change this in [svelte.config.js](https://kit.svelte.dev/docs/configuration#appdir).
-
-For building a SvelteKit app, use [adapter-static](https://kit.svelte.dev/docs/adapter-static).
 
 # Good to know
 - If you want to write frontend in Tailwind without worrying about framework/build tool specific things, [Tailwind Standalone CLI](https://tailwindcss.com/blog/standalone-cli) might be useful
