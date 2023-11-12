@@ -1,5 +1,7 @@
 To apply changes in `/configuration/*.toml` files you have to restart the program.
 
+You can use environment variables to overwrite config values, prefix is 'COPYCAT' and separator underscore, so for example `COPYCAT_application_host`
+
 # config.toml
 ```toml
 [application]
