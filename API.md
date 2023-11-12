@@ -5,6 +5,14 @@ You can set API KEY by setting environment variable `API_KEY`. To authenticate r
 
 Response content type is `application/json`. :warning: Field names are converted into camelCase ⚠️ 
 
+Error response looks like this:
+```rs
+struct DefaultResponse {
+    pub error: bool,
+    pub message: Option<String>,
+}
+```
+
 # Standard endpoints
 ## /api/all/:id - GET
 ```rs
@@ -130,20 +138,20 @@ struct NoLogResponse {
     paste_type: PasteType,
 }
 
-#[serde(rename_all = "lowercase")]
-enum PasteType {
-    Log,
-    Json,
-    Yaml,
-    Other,
-}
-
 struct LogResponse {
     version: String,
     platform: Platform,
     detections: Vec<Detection>,
     html: String,
     paste_type: PasteType,
+}
+
+#[serde(rename_all = "lowercase")]
+enum PasteType {
+    Log,
+    Json,
+    Yaml,
+    Other,
 }
 
 enum Platform {
