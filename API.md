@@ -120,3 +120,58 @@ struct Response {
   message: Option<String>,
 }
 ```
+
+# Frontend endpoints
+
+## /api/frontend/paste/:id - GET
+```rs
+struct NoLogResponse {
+    content: String,
+    paste_type: PasteType,
+}
+
+#[serde(rename_all = "lowercase")]
+enum PasteType {
+    Log,
+    Json,
+    Yaml,
+    Other,
+}
+
+struct LogResponse {
+    version: String,
+    platform: Platform,
+    detections: Vec<Detection>,
+    html: String,
+    paste_type: PasteType,
+}
+
+enum Platform {
+    Vanilla,
+    CraftBukkit,
+    Spigot,
+    Paper,
+    Pufferfish,
+    Purpur,
+    Fabric,
+    Forge,
+    BungeeCord,
+    Waterfall,
+    Velocity,
+}
+
+struct Detection {
+    pub header: String,
+    pub solutions: Vec<String>,
+    pub private: Option<bool>,
+    pub detail: Option<String>,
+    pub level: Option<DetectionLevel>,
+}
+```
+
+## /api/frontend/detail/:detail_id - GET
+```rs
+struct Response {
+    markdown: Option<String>,
+}
+```
