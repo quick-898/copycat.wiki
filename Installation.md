@@ -19,5 +19,7 @@ Make the file executable using `chmod +x copycat` command and move it to project
 Now you can run the program using `./copycat` command. All files (and directories) except `/configuration/`, `/data/`, `/frontend/`, `/scripts/` and `copycat` can be deleted.
 
 ## Installation using Docker
+TODO
 
 ## Installation using Nix
+TODO
