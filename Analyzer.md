@@ -19,7 +19,7 @@ These directories are:
 - `velocity` - only Velocity
 
 # Script file
-The Script file has 2 parts. A detection part and solution part. These parts are separated with `///`.
+The Script file has 2 parts. A detection part and solution part. These parts are separated by `///`.
 ```
 if something {
   return "SomeDetection";
