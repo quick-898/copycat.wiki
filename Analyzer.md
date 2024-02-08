@@ -3,7 +3,7 @@ Dynamic analyzer allows you to write custom detection scripts based on many fact
 
 Dynamic analyzer is powered by [Rhai](https://rhai.rs), so scripts are written in it.
 
-You can check out examples in [/scripts/](https://github.com/abc/copycat/tree/main/scripts).
+You can check out examples in [/scripts/](https://github.com/quick898/copycat/tree/main/scripts).
 
 # About
 There are multiple folders in `/scripts/` directory. In these directories you can create detection scripts. These scripts will only run if the platform of the log matches the platform directory where the script is.
@@ -116,7 +116,7 @@ Possible (case sensitive) return values are:
 vanilla, bukkit, spigot, paper, pufferfish, purpur, fabric, forge, bungeecord, waterfall, velocity
 
 ## ports
-All functions return 0 if not found. If you want to use String methods like ends_with(), first you need to convert port to string using `to_string()` fn.
+All functions return 0 if not found. If you want to use String methods like ends_with() you need to convert port to string using `to_string()` function first.
 ### ports.get(plugin/mod identifier from ports.toml: String) -> i32
 returns plugin/mod port
 
