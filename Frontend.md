@@ -56,7 +56,7 @@ struct NoLogTemplate {
 ```
 
 # Assets dir
-You can create an `/assets/` directory in `/frontend/`. These files will be available on '/assets' route.
+You can create an `/assets/` directory in `/frontend/`. These files will be available at '/assets' route.
 
 This means that if you upload favicon.ico to /assets/, the code in the templates will look like this: `<link href="/assets/favicon.ico" ...>`
 
