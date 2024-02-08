@@ -1,8 +1,8 @@
-There are 6 required files in the `/frontend/` directory - `index.htmpl`, `log.htmpl`, `yaml.htmpl`, `json.htmpl`, `detail.htmpl` and `other.htmpl`. All of these are template files.
+There are 6 required files in the `/frontend/` directory - `index.htmpl`, `log.htmpl`, `yaml.htmpl`, `json.htmpl`, `detail.htmpl` and `other.htmpl`. All of these are template files. If you use frontend framework, API endpoints should be preferred: https://github.com/quick898/copycat/wiki/API#frontend-endpoints
 
 `index.htmpl` has content shown on an index page. Other files have content shown on paste according to their type.
 
-Every file except `index.htmpl` must contain the text `##content##`, which will be replaced with paste content or detail markdown in `detail.htmpl`.
+Every file except `index.htmpl` must contain text `##content##`, which will be replaced with paste content or detail markdown in `detail.htmpl`.
 
 Upload forms points to `/upload` and `/upload_file`. These forms must use enctype `multipart/form-data`. Required input (file/textarea) name  attribute is `content`.
 
@@ -59,8 +59,6 @@ struct NoLogTemplate {
 You can create an `/assets/` directory in `/frontend/`. These files will be available on an '/assets' route.
 
 This means that if you upload favicon.ico to /assets/, the code in the templates will look like this: `<link href="/assets/favicon.ico" ...>`
-
-Template syntax like {{ id -}} might be invalid for your framework build tool. In that case you have to use some placeholder like ###id### and replace it in the build. Also you may need to make changes in some paths to static files if you're using framework other than SvelteKit.
 
 # Good to know
 - If you want to write frontend in Tailwind without worrying about framework/build tool specific things, [Tailwind Standalone CLI](https://tailwindcss.com/blog/standalone-cli) might be useful
