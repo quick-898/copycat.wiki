@@ -7,7 +7,7 @@ Every file except `index.htmpl` must contain text `##content##`, which will be r
 Upload forms points to `/upload` and `/upload_file`. These forms must use enctype `multipart/form-data`. Required input (file/textarea) name  attribute is `content`.
 
 # Log highlighting
-To highlight log levels, apply color to following classes
+To highlight log levels, apply styles to following classes
 - **i** for info
 - **w** for warn
 - **e** for error
