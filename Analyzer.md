@@ -82,7 +82,7 @@ solutions = ["Delete file {1}", "Delete file {2}"]
 
 ## plugins
 ### plugins.has(plugin_name: String) -> bool
-returns if the server has a plugin with a name
+returns if plugin with given name is installed
 
 ### plugins.has_permissive(plugin_name: String) -> bool
 same as plugins.has but case insensitive
