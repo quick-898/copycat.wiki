@@ -3,7 +3,7 @@ Standard API endpoints are accessible for everyone if `api.public` option in con
 
 You can set API KEY by setting environment variable `API_KEY`. To authenticate request, send API key in `X-API-KEY` header.
 
-Response content type is `application/json`. :warning: Field names are converted into camelCase ⚠️ 
+Response content type is `application/json`. :warning: Field names are converted into camelCase ⚠️ . *Option<T>* values returns `null` in response if the Option is *None*.
 
 Error response looks like this:
 ```rs
