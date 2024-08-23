@@ -61,7 +61,7 @@ returns if some line in a log has required text
 same as log.has_line but case insensitive
 
 ### log.has_line(must_contain: String, detection_name: String) -> Dynamic
-same as log.has_line but for text that is mutable.
+same as log.has_line but for text that is not always the same.
 
 Instead of boolean it returns Dynamic. Detection name (AmbiguousPluginName in this case) is specified in the function parameter and not in the return block. Returned value is the Dynamic. To check if it is true, check if the Dynamic equals to unit (= `()`)
 
