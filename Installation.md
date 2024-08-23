@@ -12,7 +12,7 @@ This guide assumes you're using Unix based OS (Linux/MacOS) with Git installed.
 3. Enter copycat directory using `cd copycat` command
 4. Compile the program using `cargo build --release` command
 
-After that you can find `copycat` file in `/copycat/target/release`.
+After that you can find `copycat` file in `/copycat/target/release/` directory.
 
 Make the file executable using `chmod +x copycat` command and move it to project root directory (`/copycat/` folder - same directory where `/src/`, `/frontend/` and `/configuration/` directories are).
 
